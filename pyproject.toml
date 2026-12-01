@@ -1,17 +1,19 @@
 [project]
 name = "my-databricks-project"
-version = "0.1.0"
-description = "Add your description here"
-readme = "README.md"
-authors = [
-    { name = "wenbudingyan", email = "yanjiapei99@outlook.com" }
+# 删除原来的 version = "0.1.0"
+dynamic = ["version"]  # version 动态读
+description = "Databricks Serverless Sample Project"
+dependencies = [
+    "cowsay==6.1",
 ]
-requires-python = ">=3.11"
-dependencies = []
 
-[project.scripts]
-my-databricks-project = "my_databricks_project:main"
+[tool.databricks.environment]
+environment_version = "6"
 
 [build-system]
-requires = ["uv_build>=0.13.8,<0.14.0"]
-build-backend = "uv_build"
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+# 【新增】告诉 Hatchling 去哪里找版本号
+[tool.hatch.version]
+path = "src/my_databricks_project/__init__.py"
