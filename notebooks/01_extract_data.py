@@ -1,8 +1,12 @@
 # Databricks notebook source
+# DBTITLE 1,Task 1: Extract Data
 # MAGIC %md
 # MAGIC ### Task 1: Extract Data
 # MAGIC 模拟生成一批文件路径，并通过 TaskValues 传递给下游
 
+# COMMAND ----------
+
+# DBTITLE 1,Extract and pass file paths downstream
 import cowsay
 from my_databricks_project import get_project_version  # 导入我们自己的项目包
 
