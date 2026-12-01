@@ -1,4 +1,8 @@
 # Databricks notebook source
+# /// script
+# [tool.databricks.environment]
+# environment_version = "6"
+# ///
 # DBTITLE 1,Task 1: Extract Data
 # MAGIC %md
 # MAGIC ### Task 1: Extract Data
