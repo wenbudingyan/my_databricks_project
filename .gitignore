@@ -1,0 +1,28 @@
+# ==========================
+# 1. uv 和 Python 环境
+# ==========================
+# 忽略虚拟环境目录（绝对不要提交）
+.venv/
+
+# ==========================
+# 2. Databricks 特有文件
+# ==========================
+# 忽略 Databricks 本地配置文件
+.databricks/
+# 忽略包含敏感信息的环境变量文件
+.env
+.env.local
+
+# ==========================
+# 3. 操作系统和 IDE 垃圾文件
+# ==========================
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
+# VS Code
+.vscode/settings.json
+.vscode/launch.json
+# JetBrains (PyCharm)
+.idea/
+*.iml
