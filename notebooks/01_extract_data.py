@@ -16,7 +16,7 @@ from my_databricks_project import get_project_version  # 导入我们自己的�
 
 # 1. 验证项目包是否成功安装
 print(f"Running {get_project_version()}")
-cowsay.say("Task 1 Started!")
+cowsay.tux("Task 1 Started!")
 
 # 2. 模拟生成数据
 output_paths = [
