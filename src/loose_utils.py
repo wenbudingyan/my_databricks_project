@@ -1,0 +1,1 @@
+value = 'from loose_utils'
