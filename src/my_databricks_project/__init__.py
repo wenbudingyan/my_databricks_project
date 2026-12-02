@@ -1,7 +1,7 @@
 # src/my_project/__init__.py
 
 # 定义包的版本号
-__version__ = "0.1.1"
+__version__ = "0.1.3"
 
 def get_project_version():
     """
